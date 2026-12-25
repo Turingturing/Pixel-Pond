@@ -1,0 +1,6 @@
+{
+  "name": "像素小池塘",
+  "description": "一款小而精、低内存占用的 Windows 风格像素小池塘桌面生态挂件，支持领养 18 种动态像素水生动物、鼠标悬停交互、投喂互动与轻柔背景音乐。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
